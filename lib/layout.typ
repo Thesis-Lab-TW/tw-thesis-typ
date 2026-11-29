@@ -44,16 +44,6 @@
     context v(-par.spacing - measure("").height)
   }
 
-  // Typst breaks only at spaces and hyphenation points, so a long run of Latin
-  // letters or digits, such as a URL, would run past the margin. A zero width
-  // space after every glyph lets the line break anywhere inside such a run.
-  show regex("[A-Za-z0-9]{24,}"): it => it.text.clusters().join(sym.zws)
-  // Code keeps its text as typed, copying it must not pick up the spaces
-  show raw: it => {
-    show regex("[A-Za-z0-9]{24,}"): run => run
-    it
-  }
-
   show cite: set text(fill: cfg.bibliography.color)
   show ref: set text(fill: cfg.bibliography.color)
 
