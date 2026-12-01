@@ -1,6 +1,6 @@
 // The thesis show rule: page flow from the cover to the main matter
 
-#import "layout.typ": global-rules
+#import "layout.typ": global-rules, latin-font-covers
 #import "headings.typ": heading-rules
 #import "front.typ": cover-page, verification-page
 #import "outlines.typ": outline-rules, outlines, page-label
